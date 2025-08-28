@@ -112,9 +112,7 @@ public class conexion
             int id = Integer.parseInt(sc.nextLine());
             String sql = "DELETE from personas where id = ?";
             PreparedStatement pr = conn.prepareStatement(sql);
-            pr.setString(1, "jose");
-            pr.setInt(2, 13);
-            pr.setInt(3, 1);
+            pr.setInt(1, id);
             int filas = pr.executeUpdate();
             System.out.println("✅ " + filas + " persona actualizada.");
         } catch (Exception e) {
