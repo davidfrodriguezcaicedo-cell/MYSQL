@@ -1,5 +1,6 @@
 import java.awt.*;
 import java.sql.*;
+import java.util.Scanner;
 
 public class conexion
 
@@ -53,7 +54,7 @@ public class conexion
 
     }
 
-    public static void insertar(Connection conn) throws SQLException {
+    public static void insertar(Connection conn, Scanner sc) throws SQLException {
 
         try {
             System.out.println("ingresa el nombre del usuario");
@@ -62,8 +63,8 @@ public class conexion
             int edad = Integer.parseInt(sc.nextLine());
             String sql = "INSERT INTO personas (nombre, edad) values (?, ?)";
             PreparedStatement pr = conn.prepareStatement(sql);
-            pr.setString(1, "david");
-            pr.setInt(2, 18);
+            pr.setString(1, nombre);
+            pr.setInt(2, edad);
             int filas = pr.executeUpdate();
             if (filas>0){
                 System.out.println("filas alteradas "+filas);
