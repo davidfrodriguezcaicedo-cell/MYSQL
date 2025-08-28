@@ -114,7 +114,7 @@ public class conexion
             PreparedStatement pr = conn.prepareStatement(sql);
             pr.setInt(1, id);
             int filas = pr.executeUpdate();
-            System.out.println("✅ " + filas + " persona actualizada.");
+            System.out.println("✅ " + filas + " persona eliminada");
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
