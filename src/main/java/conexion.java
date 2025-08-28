@@ -76,7 +76,7 @@ public class conexion
         }
 
     }
-    public static void solicitar(Connection conn){
+    public static void solicitar(Connection conn, Scanner sc){
         try {
             String sql = "select * from personas";
             PreparedStatement pr = conn.prepareStatement(sql);
