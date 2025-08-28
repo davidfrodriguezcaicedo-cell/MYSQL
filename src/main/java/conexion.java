@@ -93,7 +93,7 @@ public class conexion
         }
 
     }
-    public static void actualizar(Connection conn){
+    public static void actualizar(Connection conn, Scanner sc){
         try {
             String sql = "UPDATE personas set nombre = ?, edad = ? where id = ?";
             PreparedStatement pr = conn.prepareStatement(sql);
