@@ -106,7 +106,7 @@ public class conexion
             throw new RuntimeException(e);
         }
     }
-    public static void eliminar(Connection conn){
+    public static void eliminar(Connection conn, Scanner sc){
         try {
             String sql = "DELETE from personas where id = ?";
             PreparedStatement pr = conn.prepareStatement(sql);
