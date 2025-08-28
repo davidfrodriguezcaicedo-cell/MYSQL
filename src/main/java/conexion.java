@@ -56,6 +56,10 @@ public class conexion
     public static void insertar(Connection conn) throws SQLException {
 
         try {
+            System.out.println("ingresa el nombre del usuario");
+            String nombre = sc.nextLine();
+            System.out.println("ingresa la edad del usuario");
+            int edad = Integer.parseInt(sc.nextLine());
             String sql = "INSERT INTO personas (nombre, edad) values (?, ?)";
             PreparedStatement pr = conn.prepareStatement(sql);
             pr.setString(1, "david");
