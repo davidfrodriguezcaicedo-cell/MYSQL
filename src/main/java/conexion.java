@@ -97,9 +97,9 @@ public class conexion
         try {
             String sql = "UPDATE personas set nombre = ?, edad = ? where id = ?";
             PreparedStatement pr = conn.prepareStatement(sql);
-            pr.setString(1, "jose");
-            pr.setInt(2, 13);
-            pr.setInt(3, 1);
+            pr.setString(1, nombre);
+            pr.setInt(2, edad);
+            pr.setInt(3, id);
             int filas = pr.executeUpdate();
             System.out.println("✅ " + filas + " persona actualizada.");
         } catch (Exception e) {
