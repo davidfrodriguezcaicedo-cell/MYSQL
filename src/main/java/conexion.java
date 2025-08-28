@@ -108,6 +108,8 @@ public class conexion
     }
     public static void eliminar(Connection conn, Scanner sc){
         try {
+            System.out.println("selecciona el id del usuario que vas a eliminar");
+            int id = Integer.parseInt(sc.nextLine());
             String sql = "DELETE from personas where id = ?";
             PreparedStatement pr = conn.prepareStatement(sql);
             pr.setString(1, "jose");
